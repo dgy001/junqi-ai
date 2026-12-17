@@ -1,0 +1,18 @@
+{
+  "status": "searching",
+  "value": 0,
+  "algorithm": "iterative-deepening-and-or",
+  "nodes": 1359023,
+  "expanded": 748318,
+  "edges": 1359015,
+  "horizon": 8,
+  "completedHorizon": 7,
+  "cacheHits": 342626,
+  "cacheEntries": 30000,
+  "proofRank": null,
+  "seconds": 20.023,
+  "pid": 43980,
+  "running": false,
+  "updatedAt": "2026-10-30T10:38:14.450Z",
+  "proofFile": null
+}
