@@ -1,0 +1,120 @@
+{
+  "champ": "EDLBLGDFLHD.C.CEF.HIA.A.JGICKE",
+  "floor": "5/16",
+  "value": "1/2",
+  "initial": [
+    "DDLBLACELIE.H.FEG.FIJ.C.ACGKDH",
+    "LBLDLEAAJGE.H.FEG.FII.C.CCDKDH",
+    "DDLBLFAKLEG.E.EHG.HIC.A.CCJIFD",
+    "DDLBLGGALAF.J.HFE.IEI.C.CCEKDH",
+    "ABEILCHLFLH.E.DAJ.ICG.D.EDFCKG",
+    "FBAALCLCCLG.G.IJE.DDH.K.HDEEFI",
+    "EDGBLELLHIA.D.CFA.HED.I.FJCCGK",
+    "AKGBLHLELFD.I.DGE.DAH.E.CFCICJ",
+    "LBLILDICCGH.A.HGF.AKC.D.JEDFEE",
+    "JBICKFLELLF.D.GAD.HDI.C.ACEHGE"
+  ],
+  "budget": 64000,
+  "original": "DDLBLACELIE.H.FEG.FIJ.C.ACGKDH",
+  "rounds": 6,
+  "labels": 400,
+  "weak_labels": 2036,
+  "formations": [
+    {
+      "layout": "DDLBLACELIE.H.FEG.FIJ.C.ACGKDH",
+      "id": "ef5ebf3c67",
+      "p": "0",
+      "floor": "1/4"
+    },
+    {
+      "layout": "LBLDLEAAJGE.H.FEG.FII.C.CCDKDH",
+      "id": "55573e069b",
+      "p": "0",
+      "floor": "1/16"
+    },
+    {
+      "layout": "DDLBLFAKLEG.E.EHG.HIC.A.CCJIFD",
+      "id": "e059651f1d",
+      "p": "0",
+      "floor": "1/8"
+    },
+    {
+      "layout": "DDLBLGGALAF.J.HFE.IEI.C.CCEKDH",
+      "id": "25f97e0b3d",
+      "p": "0",
+      "floor": "1/8"
+    },
+    {
+      "layout": "ABEILCHLFLH.E.DAJ.ICG.D.EDFCKG",
+      "id": "f7af518724",
+      "p": "0",
+      "floor": "0"
+    },
+    {
+      "layout": "FBAALCLCCLG.G.IJE.DDH.K.HDEEFI",
+      "id": "6f26d92505",
+      "p": "0",
+      "floor": "0"
+    },
+    {
+      "layout": "EDGBLELLHIA.D.CFA.HED.I.FJCCGK",
+      "id": "b0345897c4",
+      "p": "0",
+      "floor": "0"
+    },
+    {
+      "layout": "AKGBLHLELFD.I.DGE.DAH.E.CFCICJ",
+      "id": "6112545634",
+      "p": "0",
+      "floor": "0"
+    },
+    {
+      "layout": "LBLILDICCGH.A.HGF.AKC.D.JEDFEE",
+      "id": "e526953464",
+      "p": "0",
+      "floor": "0"
+    },
+    {
+      "layout": "JBICKFLELLF.D.GAD.HDI.C.ACEHGE",
+      "id": "b259f532be",
+      "p": "0",
+      "floor": "0"
+    },
+    {
+      "layout": "DDLBLEDCLHC.F.AEF.HIE.A.GJICGK",
+      "id": "111b0b5a20",
+      "p": "4/15",
+      "floor": "1/8"
+    },
+    {
+      "layout": "DDLBLEDCLHC.F.AEF.HIE.A.GJCKGI",
+      "id": "066dc6b4d1",
+      "p": "0",
+      "floor": "1/4"
+    },
+    {
+      "layout": "EDLBLGDFLHD.C.CEF.HIA.A.JGICKE",
+      "id": "43dcfc49d5",
+      "p": "4/15",
+      "floor": "5/16"
+    },
+    {
+      "layout": "HDLBLEDFLIE.D.CEF.HGJ.A.ACICGK",
+      "id": "5e2813a7b2",
+      "p": "7/30",
+      "floor": "1/4"
+    },
+    {
+      "layout": "EDLBLGDDLIH.F.CEF.HIE.A.ACJCGK",
+      "id": "71d0980476",
+      "p": "2/15",
+      "floor": "5/16"
+    },
+    {
+      "layout": "HDLBLEDCLFE.D.CEF.HIA.A.JGICGK",
+      "id": "0732687247",
+      "p": "1/10",
+      "floor": "1/4"
+    }
+  ]
+}

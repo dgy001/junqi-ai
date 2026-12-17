@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>明棋对局 · 双人军棋</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/board.css"><script src="/board.js" defer></script></head>
+<body><header><div class="brand"><span class="stamp" aria-hidden="true">棋</span><h1>明棋对局</h1></div><span class="engine" id="engine">本机引擎</span></header>
+<main><section class="table" aria-label="军棋棋盘"><div class="tabletop"><b id="away">对方</b><span id="ply">开局布阵</span></div><div id="field"><canvas aria-hidden="true"></canvas><div id="board" role="group" aria-label="60 格棋盘"></div></div><div class="tablefoot"><b id="home">我方</b><span>铁路 <i class="rail"></i> 公路 <i class="road"></i></span></div></section>
+<aside><section><h2 id="status" aria-live="polite">准备开局</h2><p id="tip"></p><div id="error" role="alert"></div>
+<div id="setup"><label id="version-label" hidden>走棋引擎<select id="version"><option value="gen7">Gen 7 · 默认</option><option value="gen8">Gen 8 · 纯位置 NNUE</option></select></label><label>我方执色<select id="side"><option value="0">红方 · 先手</option><option value="1">蓝方 · 后手</option></select></label>
+<label>我方布阵<select id="own"><option value="custom">自己摆阵</option><option value="champ">推荐单阵</option><option value="mix">阵库随机抽阵</option></select></label>
+<label>AI 布阵<select id="style"><option value="mix">阵库随机抽阵</option><option value="champ">推荐单阵</option></select></label></div>
+<label class="time">AI 思考时间<select id="time"><option value="500">0.5 秒 / 步</option><option value="1500">1.5 秒 / 步</option><option value="3000">3.0 秒 / 步</option></select></label>
+<button id="start" class="primary">摆好，双方亮棋</button><button id="new" hidden>重新开局</button></section>
+<section id="meter" hidden><h3 id="analysis-heading">AI 上一手</h3><dl><div><dt>搜索深度</dt><dd id="depth">—</dd></div><div><dt>每秒节点</dt><dd id="speed">—</dd></div><div><dt>局势评分 <small>AI 视角</small></dt><dd id="score">—</dd></div></dl><p>预计走法 <span id="pv">—</span></p></section>
+<section id="logbox" hidden><h3>行棋记录</h3><ol id="log" reversed></ol></section>
+<details><summary>布阵与行棋规则</summary><p>军旗在大本营，地雷在后两排，炸弹不能放在最前排。开局前点两枚己子可以交换位置。双方确认后全盘亮棋，红方先走。</p><p>行营里的棋子免吃，进入大本营后不能再动。工兵能沿铁路转弯、能挖雷。炸弹碰子同归于尽。夺旗或困住对方即胜，满 1,023 手由裁判判定。</p></details>
+</aside></main></body></html>

@@ -1,0 +1,36 @@
+{
+  "name": "暗棋残局：兵站进攻夺旗",
+  "turn": 0,
+  "own": {
+    "B12": "flag",
+    "C2": "marshal",
+    "A2": "engineer"
+  },
+  "enemyInventory": {
+    "flag": 1,
+    "mine": 1,
+    "company": 1
+  },
+  "enemy": [
+    {
+      "at": "B1",
+      "types": [
+        "flag"
+      ]
+    },
+    {
+      "at": "A1",
+      "types": [
+        "mine",
+        "company"
+      ]
+    },
+    {
+      "at": "E1",
+      "types": [
+        "mine",
+        "company"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "anchors": [
+    "DDLBLACELIE.H.FEG.FIJ.C.ACGKDH",
+    "DDLBLEDCLHC.F.AEF.HIE.A.GJICGK",
+    "EDLBLGDFLHD.C.CEF.HIA.A.JGICKE",
+    "HDLBLEDFLIE.D.CEF.HGJ.A.ACICGK"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "generated": 192512,
+      "root_scores": {
+        "DDLBLADFLGE.H.CEF.HGJ.A.ECICIK": 60.46875,
+        "DDLBLGDHLGE.F.CEF.HIJ.A.ACICKE": 2.625,
+        "DDLBLGDHLEE.F.CEF.HGJ.A.ACICIK": 80.4375,
+        "DDLBLADHLGE.F.CEF.HIJ.A.ECICGK": 67.28125,
+        "HDLBLGDCLED.F.CEF.HGJ.A.ACIKIE": -4.0625,
+        "HDLBLGDDLGE.F.CEF.HEJ.A.ACICIK": -29.34375
+      }
+    },
+    {
+      "round": 2,
+      "generated": 176128,
+      "root_scores": {
+        "DDLBLADFLGE.H.CEF.HIJ.A.GCICKE": -3.625,
+        "DDLBLADHLGE.F.CEF.HGJ.A.ECICIK": 74.34375,
+        "DDLBLGDFLAE.H.CEF.HGJ.A.ECICIK": 157.5,
+        "EDLBLADFLGD.H.CEF.HGJ.A.ECICIK": 22.1875,
+        "DDLBLADFLGE.H.CEF.HGE.A.JCICIK": -42.75,
+        "DDLBLADFLGC.H.CEF.HEJ.A.EGICIK": 5.59375
+      }
+    },
+    {
+      "round": 3,
+      "generated": 196608,
+      "root_scores": {
+        "DELBLLDADEC.F.GHG.FEJ.A.HIICKC": -419.125,
+        "DELBLGDALEH.J.IFH.FIA.C.DCEGKC": -127.5625,
+        "DFHBLADELLE.C.IIG.FGD.A.ECCKJH": -256.28125,
+        "DDLBGHLJLHE.F.CAD.GIA.I.FCECEK": -401.84375,
+        "HFDBLALILDE.C.CAF.DGI.H.EJKCGE": -536.0625,
+        "EDFBLELDLCC.H.EIF.HGA.A.DIJKCG": -268.0625
+      }
+    },
+    {
+      "round": 4,
+      "generated": 188416,
+      "root_scores": {
+        "HDLBLADFLGD.C.CEF.HGJ.A.ECIKIE": -38.75,
+        "GBLDHDLALHC.C.EGF.FAE.E.IIKCJD": -404.09375,
+        "DDLBHADGLLG.F.CJA.EEI.C.EHIKFC": -372.40625,
+        "DDHBLGLELGF.C.HAF.IEE.C.AKJIDC": -360.96875,
+        "DELBLEDALAD.E.JGG.CIC.F.HCFIKH": -189.21875,
+        "HHLBLEFILAD.J.ADE.FEI.D.GCGCKC": -347.125
+      }
+    },
+    {
+      "round": 5,
+      "generated": 192512,
+      "root_scores": {
+        "DDLBLCGILCD.F.EGE.HEA.F.AHJKIC": -42.25,
+        "CBLLDLGGDEC.H.DJE.FHF.A.AKICIE": -259.0625,
+        "DLLBLJDAFID.F.CAG.HIE.H.CKGCEE": -206.71875,
+        "HLLBLADCGGE.C.DEI.FDA.E.ICJKHF": -423.125,
+        "CDLBLFHALID.C.EHE.GGJ.A.DCEIKF": -50.5,
+        "GBLDLELHDAF.I.DEG.EHC.A.FJKICC": -444.78125
+      }
+    }
+  ],
+  "top": [
+    "DDLBLGDFLAE.H.CEF.HGJ.A.ECICIK",
+    "DDLBLGDHLEE.F.CEF.HGJ.A.ACICIK",
+    "DDLBLADHLGE.F.CEF.HGJ.A.ECICIK",
+    "DDLBLADHLGE.F.CEF.HIJ.A.ECICGK",
+    "DDLBLADFLGE.H.CEF.HGJ.A.ECICIK",
+    "EDLBLADFLGD.H.CEF.HGJ.A.ECICIK",
+    "DDLBLADFLGC.H.CEF.HEJ.A.EGICIK",
+    "DDLBLGDHLGE.F.CEF.HIJ.A.ACICKE"
+  ],
+  "old": "DDLBLACELIE.H.FEG.FIJ.C.ACGKDH",
+  "network": "f83e20b5413ed54a856274ff7aaabd91499017963318d8a599075204d19bdf7a",
+  "policy": "fd5985b1f4e6c528b38f7aa7b5f1f160974aa01321867b50f19f2bf9a8e36fa3"
+}

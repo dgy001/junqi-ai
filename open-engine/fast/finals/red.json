@@ -1,0 +1,64 @@
+{
+  "seed": 8197351,
+  "budget": 64000,
+  "rows": [
+    {
+      "id": "78b17a6377",
+      "enemy": "GEHBLCLFILD.H.EAD.AGC.J.CEDIKF",
+      "pure_wdl": [
+        5,
+        0,
+        3
+      ],
+      "pure": "5/8",
+      "mix_wdl": [
+        "11/18",
+        "7/144",
+        "49/144"
+      ],
+      "mix": "61/96"
+    },
+    {
+      "id": "a6c1ea0ec1",
+      "enemy": "EELBLIDALCH.C.IFD.GAE.G.HFCDJK",
+      "pure_wdl": [
+        5,
+        2,
+        1
+      ],
+      "pure": "3/4",
+      "mix_wdl": [
+        "11/24",
+        "19/96",
+        "11/32"
+      ],
+      "mix": "107/192"
+    },
+    {
+      "id": "99379e2aab",
+      "enemy": "GEFBLAJDLLE.I.FAH.CCE.K.HGDICD",
+      "pure_wdl": [
+        6,
+        0,
+        2
+      ],
+      "pure": "3/4",
+      "mix_wdl": [
+        "37/48",
+        "0",
+        "11/48"
+      ],
+      "mix": "37/48"
+    }
+  ],
+  "worst_enemy": "GEHBLCLFILD.H.EAD.AGC.J.CEDIKF",
+  "worst_single": "5/8",
+  "worst_mix": "107/192",
+  "old_vs_new_single": [
+    2,
+    1,
+    5
+  ],
+  "old_vs_new_mix": "197/576",
+  "games": 120
+}

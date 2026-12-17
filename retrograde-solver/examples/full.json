@@ -1,0 +1,429 @@
+{
+  "name": "完整暗棋开局",
+  "turn": 0,
+  "own": {
+    "A7": "marshal",
+    "B7": "general",
+    "C7": "division",
+    "D7": "division",
+    "E7": "brigade",
+    "A8": "brigade",
+    "C8": "regiment",
+    "E8": "regiment",
+    "A9": "battalion",
+    "B9": "battalion",
+    "D9": "company",
+    "E9": "company",
+    "A10": "company",
+    "C10": "platoon",
+    "E10": "platoon",
+    "A11": "bomb",
+    "B11": "platoon",
+    "C11": "bomb",
+    "D11": "engineer",
+    "E11": "engineer",
+    "A12": "mine",
+    "B12": "flag",
+    "C12": "mine",
+    "D12": "engineer",
+    "E12": "mine"
+  },
+  "enemyInventory": {
+    "flag": 1,
+    "engineer": 3,
+    "platoon": 3,
+    "company": 3,
+    "battalion": 2,
+    "regiment": 2,
+    "brigade": 2,
+    "division": 2,
+    "general": 1,
+    "marshal": 1,
+    "bomb": 2,
+    "mine": 3
+  },
+  "enemy": [
+    {
+      "at": "A1",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "B1",
+      "types": [
+        "flag",
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "C1",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "D1",
+      "types": [
+        "flag",
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "E1",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "A2",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "B2",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "C2",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "D2",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "E2",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb",
+        "mine"
+      ]
+    },
+    {
+      "at": "A3",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "C3",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "E3",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "A4",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "B4",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "D4",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "E4",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "A5",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "C5",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "E5",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal",
+        "bomb"
+      ]
+    },
+    {
+      "at": "A6",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal"
+      ]
+    },
+    {
+      "at": "B6",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal"
+      ]
+    },
+    {
+      "at": "C6",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal"
+      ]
+    },
+    {
+      "at": "D6",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal"
+      ]
+    },
+    {
+      "at": "E6",
+      "types": [
+        "engineer",
+        "platoon",
+        "company",
+        "battalion",
+        "regiment",
+        "brigade",
+        "division",
+        "general",
+        "marshal"
+      ]
+    }
+  ]
+}

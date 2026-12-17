@@ -1,0 +1,135 @@
+{
+  "name": "网站默认布阵 · 双人布局明棋",
+  "turn": 0,
+  "site": "hullqin-layout-open-v1",
+  "round": 0,
+  "own": {
+    "E12": "company",
+    "D12": "platoon",
+    "C12": "mine",
+    "B12": "flag",
+    "A12": "mine",
+    "E11": "engineer",
+    "D11": "regiment",
+    "C11": "platoon",
+    "B11": "mine",
+    "A11": "platoon",
+    "E10": "company",
+    "C10": "battalion",
+    "A10": "regiment",
+    "E9": "brigade",
+    "D9": "company",
+    "B9": "engineer",
+    "A9": "battalion",
+    "E8": "marshal",
+    "C8": "bomb",
+    "A8": "bomb",
+    "E7": "division",
+    "D7": "division",
+    "C7": "engineer",
+    "B7": "brigade",
+    "A7": "general"
+  },
+  "enemy": [
+    {
+      "at": "E6",
+      "kind": "general"
+    },
+    {
+      "at": "D6",
+      "kind": "brigade"
+    },
+    {
+      "at": "C6",
+      "kind": "engineer"
+    },
+    {
+      "at": "B6",
+      "kind": "division"
+    },
+    {
+      "at": "A6",
+      "kind": "division"
+    },
+    {
+      "at": "E5",
+      "kind": "bomb"
+    },
+    {
+      "at": "C5",
+      "kind": "bomb"
+    },
+    {
+      "at": "A5",
+      "kind": "marshal"
+    },
+    {
+      "at": "E4",
+      "kind": "battalion"
+    },
+    {
+      "at": "D4",
+      "kind": "engineer"
+    },
+    {
+      "at": "B4",
+      "kind": "company"
+    },
+    {
+      "at": "A4",
+      "kind": "brigade"
+    },
+    {
+      "at": "E3",
+      "kind": "regiment"
+    },
+    {
+      "at": "C3",
+      "kind": "battalion"
+    },
+    {
+      "at": "A3",
+      "kind": "company"
+    },
+    {
+      "at": "E2",
+      "kind": "platoon"
+    },
+    {
+      "at": "D2",
+      "kind": "mine"
+    },
+    {
+      "at": "C2",
+      "kind": "platoon"
+    },
+    {
+      "at": "B2",
+      "kind": "regiment"
+    },
+    {
+      "at": "A2",
+      "kind": "engineer"
+    },
+    {
+      "at": "E1",
+      "kind": "mine"
+    },
+    {
+      "at": "D1",
+      "kind": "flag"
+    },
+    {
+      "at": "C1",
+      "kind": "mine"
+    },
+    {
+      "at": "B1",
+      "kind": "platoon"
+    },
+    {
+      "at": "A1",
+      "kind": "company"
+    }
+  ]
+}

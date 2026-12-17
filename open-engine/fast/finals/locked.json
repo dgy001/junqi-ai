@@ -1,0 +1,64 @@
+{
+  "champ": "DDLBLGDHLEE.F.CEF.HGJ.A.ACICIK",
+  "floor": "5/16",
+  "value": "1/2",
+  "rounds": 5,
+  "budget": 64000,
+  "original": "DDLBLACELIE.H.FEG.FIJ.C.ACGKDH",
+  "formations": [
+    {
+      "layout": "DDLBLGDFLAE.H.CEF.HGJ.A.ECICIK",
+      "id": "9093ae7246",
+      "p": "2/9",
+      "floor": "3/16"
+    },
+    {
+      "layout": "DDLBLGDHLEE.F.CEF.HGJ.A.ACICIK",
+      "id": "2ba4255d18",
+      "p": "1/3",
+      "floor": "5/16"
+    },
+    {
+      "layout": "DDLBLADHLGE.F.CEF.HGJ.A.ECICIK",
+      "id": "6f765e819d",
+      "p": "1/9",
+      "floor": "5/16"
+    },
+    {
+      "layout": "DDLBLADHLGE.F.CEF.HIJ.A.ECICGK",
+      "id": "ff689127ac",
+      "p": "5/36",
+      "floor": "3/16"
+    },
+    {
+      "layout": "DDLBLADFLGE.H.CEF.HGJ.A.ECICIK",
+      "id": "9a402fe289",
+      "p": "0",
+      "floor": "1/4"
+    },
+    {
+      "layout": "EDLBLADFLGD.H.CEF.HGJ.A.ECICIK",
+      "id": "1b059bdb5a",
+      "p": "7/36",
+      "floor": "1/4"
+    },
+    {
+      "layout": "DDLBLADFLGC.H.CEF.HEJ.A.EGICIK",
+      "id": "def603ddb5",
+      "p": "0",
+      "floor": "1/4"
+    },
+    {
+      "layout": "DDLBLGDHLGE.F.CEF.HIJ.A.ACICKE",
+      "id": "7bc0c44d5c",
+      "p": "0",
+      "floor": "1/8"
+    },
+    {
+      "layout": "DDLBLACELIE.H.FEG.FIJ.C.ACGKDH",
+      "id": "ef5ebf3c67",
+      "p": "0",
+      "floor": "3/16"
+    }
+  ]
+}

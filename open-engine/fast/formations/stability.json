@@ -1,0 +1,66 @@
+{
+  "players": [
+    "AKGBLHLELFD.I.DGE.DAH.E.CFCICJ",
+    "DBDFFLGLHLE.C.AKI.IAE.E.JDHCCG",
+    "HBGDLAGFLLE.A.FCE.IEJ.I.CKDDCH",
+    "LBLDLEAAJGD.F.DCG.IHE.I.CHFKCE",
+    "FHDBLIELELF.J.DKH.GEA.I.ACDCGC",
+    "EKCBFLDLALI.A.GDD.CJH.G.HIFEEC",
+    "HDLBLGGALAF.E.FCE.IEC.I.HDCJDK",
+    "LBGKLCCLCFE.A.IHD.EIA.H.JEDGFD",
+    "HDLBLGDELKE.C.IAE.DCF.A.IHGFJC",
+    "DLLBEGHILDE.I.CJH.CFF.A.ACGEKD"
+  ],
+  "opponents": [
+    "JELBLGDCLFC.F.ACD.IHA.I.EHDKGE",
+    "DDLBLGGALAJ.E.HFE.IEI.C.CKCFHD",
+    "LAEBLFCJLEI.G.AED.FKC.I.HCGDHD",
+    "CBLLLEJCGFD.F.ACD.IHA.I.EDEKGH"
+  ],
+  "trials": [
+    {
+      "lower": 64000,
+      "higher": 128000,
+      "top5_common": 4,
+      "spearman": 0.9146341463414634,
+      "low_score": [
+        0.03125,
+        0.53125,
+        0.484375,
+        0.6875,
+        0.453125,
+        0.03125,
+        0.5,
+        0.0,
+        0.796875,
+        0.21875
+      ],
+      "high_score": [
+        0.15625,
+        0.75,
+        0.453125,
+        0.546875,
+        0.515625,
+        0.09375,
+        0.515625,
+        0.0625,
+        0.59375,
+        0.484375
+      ],
+      "low_top": [
+        "3d8e167315",
+        "4d4c5f3f16",
+        "88bbf089a3",
+        "b1ae27ce72",
+        "f8f19169ff"
+      ],
+      "high_top": [
+        "37d2373967",
+        "3d8e167315",
+        "4d4c5f3f16",
+        "88bbf089a3",
+        "b1ae27ce72"
+      ]
+    }
+  ]
+}

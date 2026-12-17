@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>军棋 · 逆向求解</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><p class="eyebrow">RULES → SEARCH → PROOF</p><h1>军棋 · 逆向求解</h1><p class="subtitle">计算具体局面，找覆盖全部反击的获胜策略。</p></div><span class="badge">双人布局明棋 · 网站规则已对照</span></header>
+<main>
+<section class="board-panel">
+<div class="board-toolbar"><label>局面 <select id="preset"><option value="open">网站默认布阵 · 双人明棋</option><option value="open-example">明棋残局：司令与工兵协同</option><option value="full">完整暗棋开局（旧模式）</option><option value="hidden">残局：兵站夺旗</option><option value="dilemma">暗棋：左右两难</option><option value="reveal">残局：司令亮旗</option></select></label><button id="reset" class="quiet">重置</button></div>
+<div class="board" id="board" aria-label="军棋棋盘"></div>
+<div class="legend"><span><i class="own-dot"></i>我方</span><span><i class="enemy-dot"></i>敌方 / 暗子</span><span>圆圈为行营 · 双框为大本营</span></div>
+<p id="selection" class="hint">点击两个我方棋子交换位置；点击暗子查看可能身份。</p>
+<details class="editor"><summary>编辑局面 / 导入文件</summary><p class="hint">坐标 A1–E12；我方在下。JSON 可编辑棋子、暗子身份范围与轮到谁走。</p><textarea id="position-json" spellcheck="false" aria-label="局面 JSON"></textarea><div class="row"><button id="apply-json">应用局面</button><button id="save-position" class="quiet">导出局面</button><label class="file-button">导入局面或证明<input id="file" type="file" accept=".json,application/json"></label></div></details>
+</section>
+<section class="analysis-panel">
+<div class="mode-row"><label>计算目标 <select id="mode"><option value="position">求解当前局面 / 阵法</option><option value="formations">枚举合法布阵，寻找必胜证明</option></select></label><label>轮到谁走 <select id="turn"><option value="0">我方</option><option value="1">对方</option></select></label><label>双方已走步数 <input id="round" type="number" min="0" max="1023" step="1" value="0" style="width:7em"></label></div>
+<div class="row controls"><button id="start" class="primary">开始逆向求解</button><button id="pause" disabled>暂停</button><button id="stop" disabled class="quiet">停止</button></div>
+<div id="status" class="status" data-kind="idle"><span class="status-dot"></span><strong id="status-title">等待计算</strong><p id="status-detail">完整开局可持续搜索；残局示例可以直接得到可复核的结论。</p></div>
+<div class="metrics"><div><span>已访问节点</span><strong id="nodes">0</strong></div><div><span>已展开节点</span><strong id="expanded">0</strong></div><div><span>计算用时</span><strong id="elapsed">0.0 s</strong></div></div>
+<p class="model-note" id="model-note">布局明棋按网站规则计算；获胜策略必须能在剩余步数内完成。</p>
+<div id="candidate-list" class="candidate-list" hidden></div>
+<section class="proof-panel" id="proof-panel" hidden><div class="section-title"><h2 id="proof-title">策略证明</h2><button id="save-proof" class="quiet">导出证明</button></div><p id="proof-summary"></p><p id="proof-context" class="hint"></p><div id="proof-choices"></div><div class="row"><button id="proof-back" class="quiet">上一步</button><button id="proof-root" class="quiet">回到起点</button></div></section>
+<details class="explanation"><summary>这台求解器怎样得出结论？</summary><p>从夺旗或无棋可走的终局向前传播。我方行动找到一个成功走法即可；对方的所有合法反击必须覆盖。重复局面共用计算结果。</p><p>明棋采用逐步加深的搜索，找到完整证明后重新生成合法走法复核。网站上限为双方合计 1023 步，因此必须填入真实的已走步数。计时超时、认输、双方协商和棋不作为保证取胜的依据。</p><p>这不是概率胜率。未完成的搜索保持未知；具体残局的必胜证明不代表完整军棋已被解决。明棋模式针对给定双方布阵，不将它冒充对所有敌方布阵的证明。</p><p>保留的暗棋模式使用原来的最不利信息模型与无限循环和局定义。网站 <a href="https://game.hullqin.cn/jq" target="_blank" rel="noreferrer">布局明棋</a> 的行棋和碰撞规则已用公开代码交叉检查；翻棋规则不适用。</p></details>
+<p id="error" role="alert" hidden></p>
+</section>
+</main>
+<footer>本地运算 · 数据留在本机 · 必胜结论附完整应对分支</footer>
+<script src="engine.js"></script><script src="hullqin-open.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,35 @@
+{
+  "name": "不能偷看身份再选边",
+  "turn": 0,
+  "own": {
+    "B12": "flag",
+    "C1": "marshal"
+  },
+  "enemyInventory": {
+    "flag": 1,
+    "mine": 1,
+    "engineer": 1
+  },
+  "enemy": [
+    {
+      "at": "B1",
+      "types": [
+        "flag",
+        "mine"
+      ]
+    },
+    {
+      "at": "D1",
+      "types": [
+        "flag",
+        "mine"
+      ]
+    },
+    {
+      "at": "B11",
+      "types": [
+        "engineer"
+      ]
+    }
+  ]
+}

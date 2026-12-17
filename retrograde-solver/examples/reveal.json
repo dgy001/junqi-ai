@@ -1,0 +1,36 @@
+{
+  "name": "司令阵亡后的亮旗分支",
+  "turn": 0,
+  "own": {
+    "B12": "flag",
+    "A3": "bomb",
+    "C1": "engineer"
+  },
+  "enemyInventory": {
+    "flag": 1,
+    "mine": 1,
+    "marshal": 1
+  },
+  "enemy": [
+    {
+      "at": "B1",
+      "types": [
+        "flag",
+        "mine"
+      ]
+    },
+    {
+      "at": "D1",
+      "types": [
+        "flag",
+        "mine"
+      ]
+    },
+    {
+      "at": "A2",
+      "types": [
+        "marshal"
+      ]
+    }
+  ]
+}
