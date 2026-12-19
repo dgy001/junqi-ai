@@ -4,9 +4,16 @@
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),cp=require('node:child_process');
 const J=require('./engine.js'),H=require('./hullqin-open.js'),N=require('./research/native-open.cjs');
 const ROOT=__dirname,manifest=path.join(ROOT,'results/live-search.json'),port=Number(process.env.JUNQI_PORT||8769);
+function hasNative() {
+ try {
+  fs.accessSync(path.join(ROOT,'research/fast-open'), fs.constants.X_OK);
+  fs.accessSync(path.join(ROOT,'research/board.dat'), fs.constants.R_OK);
+  return true;
+ } catch { return false; }
+}
 let job=null,children=new Map(),closing=false,proofMemory=null;
 function save(){if(!job)return;try{fs.writeFileSync(manifest+'.tmp',JSON.stringify(job,null,2));fs.renameSync(manifest+'.tmp',manifest);job.storageWarning=null;}catch(e){job.storageWarning='进度保存失败，计算继续：'+e.message;try{fs.unlinkSync(manifest+'.tmp');}catch{}}}
-function snapshot(){if(!job)return {available:true,job:null};const stats=Object.values(job.branches);
+function snapshot(){if(!hasNative())return {available:false,job:null};if(!job)return {available:true,job:null};const stats=Object.values(job.branches);
  return {available:true,job:{id:job.id,input:job.input,phase:job.phase,error:job.error,storageWarning:job.storageWarning,hasProof:!!job.proofFile||!!proofMemory,verification:job.verification,
   stats:{status:'searching',nodes:stats.reduce((n,s)=>n+(s.nodes||0),0),expanded:stats.reduce((n,s)=>n+(s.expanded||0),0),seconds:Math.max(0,...stats.map(s=>s.seconds||0)),
    horizon:Math.min(...stats.map(s=>s.horizon||0)),completedHorizon:Math.min(...stats.map(s=>s.completedHorizon??-1)),branches:stats}}};}
@@ -39,6 +46,7 @@ function launch(){
  }
 }
 function begin(input){
+ if(!hasNative())throw Error('先运行 sh build-native.sh 编译本机求解器');
  if(children.size)throw Error('已有计算在运行，请暂停或停止后再切换局面');
  const {state}=J.scenario(input);if(!H.isOpen(state))throw Error('本机持续搜索仅用于双方身份公开的布局明棋');H.round(input.round??0);
  const id=crypto.createHash('sha256').update(JSON.stringify({b:N.board(state),turn:state.turn,round:input.round??0})).digest('hex').slice(0,20);
@@ -50,6 +58,8 @@ function json(res,data,code=200){res.writeHead(code,{'Content-Type':'application
 const server=http.createServer(async(req,res)=>{
  try{
   const url=new URL(req.url,'http://127.0.0.1:'+port);
+  if(url.pathname==='/favicon.ico'){res.writeHead(204);res.end();return;}
+  if(url.pathname==='/results/open-campaign.json'&&!fs.existsSync(path.join(ROOT,'results/open-campaign.json')))return json(res,null);
   if(url.pathname.startsWith('/api/')){
    if(req.headers.origin&&!['http://127.0.0.1:'+port,'http://localhost:'+port].includes(req.headers.origin))return json(res,{error:'Origin not allowed'},403);
    if(req.method==='GET'&&url.pathname==='/api/status')return json(res,snapshot());
@@ -75,6 +85,6 @@ const server=http.createServer(async(req,res)=>{
 });
 server.listen(port,'127.0.0.1',()=>{
  console.log('Junqi native service: http://127.0.0.1:'+port);
- if(fs.existsSync(manifest)){job=JSON.parse(fs.readFileSync(manifest));if(['running','pausing','stopping'].includes(job.phase))job.phase='paused';if(process.argv.includes('--resume')&&job.phase==='paused')launch();}
+ if(fs.existsSync(manifest)){job=JSON.parse(fs.readFileSync(manifest));if(['running','pausing','stopping'].includes(job.phase))job.phase='paused';if(hasNative()&&process.argv.includes('--resume')&&job.phase==='paused')launch();}
 });
 for(const signal of ['SIGINT','SIGTERM'])process.on(signal,()=>{if(closing)return;closing=true;halt(true);server.close();const timer=setInterval(()=>{if(!children.size){clearInterval(timer);process.exit(0);}},100);});

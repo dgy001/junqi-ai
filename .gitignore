@@ -28,3 +28,7 @@ coverage/
 *.partial
 checkpoints/
 build/
+
+/retrograde-solver/research/fast-open
+/retrograde-solver/research/board.dat
+/retrograde-solver/results/

@@ -1,4 +1,4 @@
-name: Solver examples
+name: Solver and native proof
 on:
   push:
     branches: [main]
@@ -21,7 +21,13 @@ jobs:
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: Check bundled scenarios and proof replay
+      - name: Small scenarios and proof replay
         working-directory: retrograde-solver
         run: |
           node tests.cjs
+      - name: Build native search and verify a proof
+        working-directory: retrograde-solver
+        run: |
+          sh build-native.sh
+          node research/native-open.cjs examples/one-move.json --depth 2 --cache-pow 12 --prefix results/quick
+          node -e "require('node:assert/strict').equal(require('./results/quick.report.json').verification.plies, 1)"

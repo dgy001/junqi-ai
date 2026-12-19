@@ -1,0 +1,8 @@
+{
+  "name": "明棋残局 · 一步夺旗",
+  "site": "hullqin-layout-open-v1",
+  "round": 0,
+  "turn": 0,
+  "own": { "B12": "flag", "B2": "engineer" },
+  "enemy": [{ "at": "B1", "kind": "flag" }, { "at": "C8", "kind": "marshal" }]
+}

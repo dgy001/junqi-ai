@@ -873,7 +873,7 @@ else globalThis.HullqinOpen=createHullqinOpen(globalThis.Junqi);
   async function pollNative(){if(polling||location.protocol!=='http:')return;polling=true;try{await updateNative(await nativeRequest('/api/status'));}catch{if(nativeActive())status('暂时无法读取计算进度','等待本机服务恢复连接；当前页面不会重新启动搜索。');}finally{polling=false;}}
   async function pollCampaign(){
     if(!nativeAvailable)return;
-    try{const c=await nativeRequest('/results/open-campaign.json');$('candidate-list').hidden=false;$('candidate-list').replaceChildren();
+    try{const c=await nativeRequest('/results/open-campaign.json');if(!c)return;$('candidate-list').hidden=false;$('candidate-list').replaceChildren();
       const title=document.createElement('p');title.textContent='另行运行的完整阵法筛选：'+c.candidates.length+' 套候选 × '+c.opponents.length+' 套敌阵。已保存 '+c.completedSlices+' 轮搜索进度。';$('candidate-list').append(title);
       for(const candidate of c.candidates){const pairs=c.pairs.filter(p=>p.candidate===candidate.id),verified=pairs.filter(p=>p.branches[0]?.verification).length,line=document.createElement('div');
         line.textContent=candidate.name+' · '+(candidate.rejected?'发现经复核的强制反例':'待证明，对 '+verified+'/'+pairs.length+' 套敌阵已有获胜证明');$('candidate-list').append(line);}

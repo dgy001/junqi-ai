@@ -1,10 +1,10 @@
 # 军棋逆向求解器
 
-运行 `node server.cjs --resume`，打开 http://127.0.0.1:8769/军棋逆向求解.html 使用本机原生持续搜索。默认是双人布局明棋，双方棋子身份全部公开。页面关闭或刷新不会结束后台计算；暂停后可以从压缩检查点恢复。双击 HTML 文件使用离线浏览器 Worker，离线模式关闭页面后计算结束。源文件为 `engine.js`、`hullqin-open.js`、`app.js`、`index.html`、`style.css`；改源码后执行 `node build.cjs` 更新单文件版本。
+在当前目录运行 `sh build-native.sh`，使用 C++20 和 zlib 编译并验证原生程序。然后运行 `node server.cjs --resume`，打开 http://127.0.0.1:8769/军棋逆向求解.html 使用本机原生持续搜索。默认是双人布局明棋，双方棋子身份全部公开。页面关闭或刷新不会结束后台计算；暂停后可以从压缩检查点恢复。双击 HTML 文件使用离线浏览器 Worker，离线模式关闭页面后计算结束。源文件为 `engine.js`、`hullqin-open.js`、`app.js`、`index.html`、`style.css`；改源码后执行 `node build.cjs` 更新单文件版本。
 
 ## 网站布局明棋（当前默认）
 
-按用户提供的 https://game.hullqin.cn/jq/h574 所属网站的“布局明棋”（rule=1）检查。该房间当时选中的是布局暗棋；未更改房间或加入对局。规则依据为公开前端模块 `jq.cc973eee.chunk.js`，原文件、SHA-256 和可重复的交叉检查保存在 `research/hullqin/`。文章规则页在本次访问中未返回正文，未据此推测规则；服务端未独立核验。
+按用户提供的 https://game.hullqin.cn/jq/h574 所属网站的“布局明棋”（rule=1）检查。该房间当时选中的是布局暗棋；未更改房间或加入对局。规则依据为公开前端模块 `jq.cc973eee.chunk.js`，公开版本不含第三方网站的原始模块或独立对照工具。文章规则页在本次访问中未返回正文，未据此推测规则；服务端未独立核验。
 
 现有引擎与网站在行营、大本营、铁路、工兵转弯、吃子、炸弹、地雷、夺旗和无棋可走的判定上，通过了 2480 个局面、73315 个合法转移的对照；其中另覆盖 120 种攻守身份组合和 600 项布阵限制。此为明确范围的测试，不是穷尽完整游戏的规则等价证明。
 
@@ -21,8 +21,7 @@
 node open-cli.cjs --example --seconds 10 --out results/hullqin-open-example.proof.json
 node open-cli.cjs --verify results/hullqin-open-example.proof.json
 node open-cli.cjs examples/hullqin-open.json --seconds 10 --report results/hullqin-full-opening.json
-node open-tests.cjs
-node research/hullqin/check.cjs
+node tests.cjs
 ```
 
 CLI 计算预算用完时退出码为 3，表示尚未证明。网页可暂停、继续或停止。明棋 JSON 导入/导出保留 `round`；输入不含 `round` 时按 0 计算，分析实战残局须填入真实步数。原有暗棋模式保留，下面的隐藏信息模型与无限循环和局说明适用于该旧模式。
